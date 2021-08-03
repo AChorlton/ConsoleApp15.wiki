@@ -25,12 +25,10 @@ The Application should:
 6. A Mobile Phone App version of the converter
 ## Design: UML Activity Diagram
 ### Stage 1
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/AD_MilesToFeet.jpg)
-### Stage 3
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+![Activity Diagram](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App01%20Testing/UML%20Diagram.JPG)
 ## Design: UML Class Diagram (10 Marks)
 *The student should add a Class diagram of the completed App01 here*
-![App01 Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20VS%20Class%20Diagram.jpg)
+![App01 Class Diagram](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App01%20Testing/Class%20Diagram.JPG)
 This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
 
 ## Console Testing: Screen Shots (16 Marks)
