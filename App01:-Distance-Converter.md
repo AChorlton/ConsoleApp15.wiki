@@ -66,8 +66,8 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension, or limitation
-2. Improvement, Extension or limitation
+1. The code could be more efficient
+2. There is no web application version of the program
 3. Improvement, Extension, or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension, or limitation
+4. The program could display a more accurate calculation output 
+5. There is only 3 conversion options to chose from, an improvement would be to add more distance units such as yards, centimeters, millimeters etc
