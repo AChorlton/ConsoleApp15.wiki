@@ -91,8 +91,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
   
 ### Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension, or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension, or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension, or limitation
+1. The user is only able to input data about themselves in preset units, alternatively, the program could be set up so that the user is able to enter their data as any unit of measurement regardless of it being imperial units or metric units. The program would then just have to convert those units into one baseline set of units so that it can then calculate the user's BMI. 
+2. There could be a description of what the program does once the user has chosen the one that they want to use. For instance, if the user chose the BMI after opening the program and typing in '2' to select the BMI calculator, the program would then display a description of what this part of the app does which would be displayed at the top of the screen.
+3. There could be a go-back process within the BMI section that would allow the user to go back to a section of the calculator if they had input their data wrong so that they could correct their mistake and then receive an accurate BMI output. 
+4. Rather than just a warning message directed towards BAME groups the warning could be followed up with an explanation of what complications and risks that these groups could face with a too high or too low BMI result
+5. There should be an option to select whether or not the user is a member of a BAME group, therefore after receiving their BMI result they could then receive the warning and explanations into the risks that they could face.
