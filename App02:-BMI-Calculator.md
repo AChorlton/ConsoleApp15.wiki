@@ -62,6 +62,33 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 [Functionality Test 12](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/1.%20BlackBoxTest12.JPG)
 
+#### Black Box Testing for BMI Calculator
+![TestTableCalculator](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/2.%20blackboxcalculationtesttable.JPG)
+
+[Test 1](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest1.JPG) 
+
+[Test 2](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest2.JPG)
+
+[Test 3](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest3.JPG) 
+
+[Test 4](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest4.JPG) 
+
+[Test 5](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest5.JPG) 
+
+[Test 6](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest6.JPG) 
+
+[Test 7](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest7.JPG) 
+
+[Test 8](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest8.JPG) 
+
+[Test 9](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest9.JPG) 
+
+[Test 10](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest10.JPG) 
+
+[Test 11](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest11.JPG) 
+
+[Test 12](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App02%20Testing/blackboxcalculationtest12.JPG)
+  
 ### Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension, or limitation
