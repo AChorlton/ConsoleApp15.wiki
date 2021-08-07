@@ -40,7 +40,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ![TestScreenshot](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App03%20Testing/Testing5.JPG)
 
 ### Results of Unit Testing (44 Marks)
-![UnitTestingScreenshot](https://github.com/AChorlton/ConsoleApp15/tree/master/ConsoleAppProject/Images/App03%20Testing)
+![UnitTestingScreenshot](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App03%20Testing/UnitTesting.JPG)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. To improve the quality of this work, I might have added a strategy to ensure just 1 student's imprint can be added
