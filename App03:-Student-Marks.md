@@ -33,8 +33,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screenshot to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension, or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension, or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension, or limitation
+1. To improve the quality of this work, I might have added a strategy to ensure just 1 student's imprint can be added
+2. Another limitation is that I did exclude anything under an F (like an ungraded) for students that didn't hand anything in
+3. The principal limitation of this code is that you can just add every one of the 10 student's marks without a moment's delay
+4. There is an issue in some cases with the shade of the console remaining the stay tone as the heading/content
+5. To work on this work, I might have added a technique to have the option to change and additionally eliminate a student's imprint
