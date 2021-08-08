@@ -23,18 +23,17 @@ The user can:-
 8. Like and unlike a particular post.
 ## Design
 ### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
+![Case Diagram](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App04%20Testing/UML%20Diagram.JPG)
 ### UML: Class Diagram (14 marks)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App04%20Testing/Class%20Diagram.JPG)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screenshots as possible*
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension, or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension, or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension, or limitation
+1. There is by all accounts an issue in the event that you put a space after an individual's name that it doesn't appear to distinguish it is a similar individual
+2. My last improvement would be to have a WebApps adaptation for this app to make it look and capacity better
+3. There could be an alternative to erase the entirety of a client's posts
+4. There could be a mistake taking care of several bits of code
+5. There ought to be an alternative to add a user's name to the comments/likes
