@@ -27,7 +27,15 @@ The user can:-
 ### UML: Class Diagram (14 marks)
 ![Class Diagram](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App04%20Testing/Class%20Diagram.JPG)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screenshots as possible*
+[Test 1](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App04%20Testing/Test1.JPG)
+[Test 2](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App04%20Testing/Test2.JPG)
+[Test 3](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App04%20Testing/Test3.JPG)
+[Test 4]()
+[Test 5]()
+[Test 6](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App04%20Testing/Test%206.JPG)
+[Test 7](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App04%20Testing/Test%207.JPG)
+[Test 8]()
+[Test 9](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App04%20Testing/Test9.JPG)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. There is by all accounts an issue in the event that you put a space after an individual's name that it doesn't appear to distinguish it is a similar individual
