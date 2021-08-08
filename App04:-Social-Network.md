@@ -28,8 +28,6 @@ The user can:-
 ![Class Diagram](https://github.com/AChorlton/ConsoleApp15/blob/master/ConsoleAppProject/Images/App04%20Testing/Class%20Diagram.JPG)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screenshots as possible*
-### Black Box Testing
-*NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. There is by all accounts an issue in the event that you put a space after an individual's name that it doesn't appear to distinguish it is a similar individual
